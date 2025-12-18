@@ -1,2 +1,7 @@
-# mi-primer-proyecto-github
-Este repositorio fue creado como parte de una actividad académica para aprender el uso básico de GitHub como herramienta profesional. Incluye la configuración de un perfil, la creación de repositorios y la documentación de proyectos, fortaleciendo habilidades digitales y de autogestión en entornos colaborativos de desarrollo de software.
+# Mi Primer Proyecto en GitHub
+
+Proyecto realizado como parte de la actividad Creación de Perfil Profesional en GitHub.
+
+Proyecto: Competencias y Servicios Digitales para Jóvenes en Situación de Vulnerabilidad en El Salvador – LAMARR-ESPAÑA
+
+Autor: Daniela Alexandra Hernández Sorto
